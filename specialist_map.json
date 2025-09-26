@@ -1,0 +1,21 @@
+{
+  "fever": "General Physician",
+  "shortness of breath": "Pulmonologist",
+  "cough": "Pulmonologist",
+  "chest pain": "Cardiologist",
+  "palpitations": "Cardiologist",
+  "rash": "Dermatologist",
+  "itching": "Dermatologist",
+  "headache": "Neurologist",
+  "migraine": "Neurologist",
+  "dizziness": "Neurologist",
+  "stomach pain": "Gastroenterologist",
+  "abdominal pain": "Gastroenterologist",
+  "joint pain": "Orthopedic",
+  "back pain": "Orthopedic",
+  "eye pain": "Ophthalmologist",
+  "ear pain": "ENT",
+  "sore throat": "ENT",
+  "urinary pain": "Urologist",
+  "blood in stool": "Gastroenterologist"
+}

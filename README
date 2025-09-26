@@ -1,0 +1,13 @@
+# Health Navigator (Open Data Edition)
+
+Simple Streamlit app combining:
+- disease.sh (open COVID stats)
+- Health.gov topic lookup (if available)
+- local Symptom → Specialist mapping (offline JSON)
+
+## Run locally
+1. Create venv & install:
+   ```bash
+   python -m venv venv
+   source venv/bin/activate   # Windows: venv\Scripts\activate
+   pip install -r requirements.txt
